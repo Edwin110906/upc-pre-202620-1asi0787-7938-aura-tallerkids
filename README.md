@@ -1,0 +1,2 @@
+# upc-pre-202620-1asi0787-7938-aura-tallerkids
+Base de datos relacional (SQL Server 3FN) y no relacional (MongoDB) para TallerKids – Startup Aura (UPC 1ASI0787, NRC 7938).
